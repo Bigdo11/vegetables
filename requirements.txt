@@ -1,0 +1,10 @@
+pandas==3.0.0
+numpy
+pyarrow
+pyyaml
+scikit-learn
+lightgbm==4.6.0
+xgboost==3.2.0
+torch
+google-cloud-firestore
+pytest

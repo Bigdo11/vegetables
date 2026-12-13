@@ -1,0 +1,40 @@
+kamis:
+  cert_key: "YOUR_KAMIS_CERT_KEY"
+  cert_id: "YOUR_KAMIS_CERT_ID"
+  base_url: "https://www.kamis.or.kr/service/price/xml.do"
+  start_day: "2026-01-01"
+  end_day: "2026-01-01"
+
+kosis:
+  api_key: "YOUR_KOSIS_API_KEY"
+  base_url: "https://kosis.kr/openapi/Param/statisticsParameterData.do"
+  start_month: "202601"
+  end_month: "202601"
+  start_year: "2026"
+  end_year: "2026"
+  trade:
+    org_id: "749"
+    tbl_id: "DT_749001_H000002"
+
+wholesale:
+  api_key: "YOUR_WHOLESALE_API_KEY"
+  start_day: "2026-01-01"
+  end_day: "2026-01-01"
+
+weather:
+  api_key: "YOUR_WEATHER_API_KEY"
+  base_url: "http://apis.data.go.kr/1360000/AsosDalyInfoService/getWthrDataList"
+
+preprocess:
+  start_date: "2026-01-01"
+  end_date: "2026-01-01"
+
+paths:
+  raw_kamis: "data/raw/kamis"
+  raw_wholesale: "data/raw/wholesale"
+  raw_weather: "data/raw/weather"
+  raw_cpi: "data/raw/cpi"
+  raw_production: "data/raw/production"
+  raw_trade: "data/raw/trade"
+  processed: "data/processed"
+  features: "data/features"
